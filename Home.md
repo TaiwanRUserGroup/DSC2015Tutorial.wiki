@@ -17,6 +17,8 @@ Warning in install.packages :
 
 ### Error in install.packages : object 'pkgs.outdated' not found
 
+![](http://i.imgur.com/oScc5oT.jpg)
+
 1. 重開rsession
 1. 依照[安裝課程所需套件](https://github.com/TaiwanRUserGroup/DSC2015Tutorial#安裝課程所需套件)安裝套件
 
