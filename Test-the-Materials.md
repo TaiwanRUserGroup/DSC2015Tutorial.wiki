@@ -19,7 +19,7 @@ test_course(file.path(get_swirl_option("courses_dir"), "DSC2015"))
 
 ## 回報結果
 
-無論順利或不順利，請依照<https://github.com/TaiwanRUserGroup/DSC2015Tutorial/issues/3#issuecomment-126367095>的說明做回報！
+無論順利或不順利，請依照<https://github.com/TaiwanRUserGroup/DSC2015Tutorial/issues/3#issuecomment-126367095>的說明做回報！或是直接私訊給Wush
 
 謝謝
 
