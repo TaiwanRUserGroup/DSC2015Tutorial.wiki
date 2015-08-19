@@ -108,3 +108,8 @@ swirl::uninstall_all_courses()
 DSC2015R::install_course()
 ```
 
+## Crash
+
+![](http://i.imgur.com/O4WLSMH.jpg)
+
+1. 如果是mac，可以先執行`install.packages('dplyr', repos = 'http://taiwanrusergroup.github.io/R', type = 'source')`後再嘗試載入DSC2015R
