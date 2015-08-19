@@ -74,7 +74,14 @@ There were 27 warnings (use warnings() to see them)
       problem creating directory /usr/local/lib/R/site-library/DSC2015R/basic/swirl/DSC2015/R_Basic_Part_5-For: Permission denied
     ```
 
-可以透過更改swirl的`courses_dir`來解決。例如：
+### 重新安裝swirl
+
+1. `install.packages('swirl', repos = 'http://taiwanrusergroup.github.io/R')`
+1. DSC2015R::install_course()
+
+### 更改課程安裝目錄
+
+也可以透過更改swirl的`courses_dir`來解決。例如：
 
 ```
 swirl::set_swirl_options(courses_dir = getwd())
