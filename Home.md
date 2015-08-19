@@ -60,3 +60,13 @@ There were 27 warnings (use warnings() to see them)
 swirl::set_swirl_options(courses_dir = getwd())
 DSC2015R::install_course()
 ```
+
+## 課程名稱過多或過少
+
+請執行：
+
+```
+packageVersion("DSC2015R") # 確認版本是 1.0 或以上
+swirl::uninstall_all_courses()
+DSC2015R::install_course()
+```
