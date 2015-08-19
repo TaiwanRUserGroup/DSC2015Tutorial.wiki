@@ -15,6 +15,11 @@ Warning in install.packages :
 1. 檢查網路
 1. 使用分流網站
 
+### Error in install.packages : object 'pkgs.outdated' not found
+
+1. 重開rsession
+1. 依照[安裝課程所需套件](https://github.com/TaiwanRUserGroup/DSC2015Tutorial#安裝課程所需套件)安裝套件
+
 ### unable to move temporary installation
 
 ```
