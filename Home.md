@@ -15,6 +15,21 @@ Warning in install.packages :
 1. 檢查網路
 1. 使用分流網站
 
+### 下載錯誤
+
+```
+Error in read.dcf(file.path(pkgname, "DESCRIPTION"), c("Package", "Type")) : 
+  無法開啟連結
+此外: Warning messages:
+1: In download.file(url, destfile, method, mode = "wb", ...) :
+  downloaded length 14311899 != reported length 28526690
+2: In unzip(zipname, exdir = dest) : 從 zip 檔案中解開 1 時發生錯誤
+3: In read.dcf(file.path(pkgname, "DESCRIPTION"), c("Package", "Type")) :
+  無法開啟壓縮過的檔案 'DSC2015R/DESCRIPTION'，可能的原因是 'No such file or directory'
+```
+
+1. 重新執行`source("http://140.112.170.196/R/init.R")`
+
 ### Error in install.packages : object 'pkgs.outdated' not found
 
 ![](http://i.imgur.com/oScc5oT.jpg)
