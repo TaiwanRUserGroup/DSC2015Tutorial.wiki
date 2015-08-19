@@ -1,5 +1,3 @@
-FAQ:
-
 ## 安裝失敗
 
 ### http 404
@@ -83,6 +81,23 @@ swirl::set_swirl_options(courses_dir = getwd())
 DSC2015R::install_course()
 ```
 
+## 套件載入錯誤
+
+### 出處：<https://github.com/TaiwanRUserGroup/DSC2015Tutorial/issues/19>
+
+```
+library(DSC2015R)
+Loading required package: dplyr
+Error in dyn.load(file, DLLpath = DLLpath, ...) : 
+無法載入共享物件 '/Library/Frameworks/R.framework/Versions/3.2/Resources/library/dplyr/libs/dplyr.so' ：
+dlopen(/Library/Frameworks/R.framework/Versions/3.2/Resources/library/dplyr/libs/dplyr.so, 6): Library not loaded: /Library/Frameworks/R.framework/Versions/3.1/Resources/lib/libR.dylib
+Referenced from: /Library/Frameworks/R.framework/Versions/3.2/Resources/library/dplyr/libs/dplyr.so
+Reason: image not found
+錯誤: package ‘dplyr’ could not be loaded
+```
+
+1. 可使用`install.packages('dplyr', repos = 'http://taiwanrusergroup.github.io/R', type = 'source')`自行編譯
+
 ## 課程名稱過多或過少
 
 請執行：
@@ -92,3 +107,4 @@ packageVersion("DSC2015R") # 確認版本是 1.0 或以上
 swirl::uninstall_all_courses()
 DSC2015R::install_course()
 ```
+
