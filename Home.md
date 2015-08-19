@@ -2,6 +2,32 @@ FAQ:
 
 ## 安裝失敗
 
+### http 404
+
+```
+Warning in install.packages :
+  cannot open: HTTP status was '404 Not Found'
+```
+
+1. 重開R session
+1. 檢查路徑是否正確（建議從說明網站複製貼上）
+1. 重跑
+1. 檢查網路
+1. 使用分流網站
+
+### unable to move temporary installation
+
+```
+Warning in install.packages :
+  unable to move temporary installation ‘C:\Program Files\R\R-3.2.0\library\file1c9813fd1157\DSC2015R’ to ‘C:\Program Files\R\R-3.2.0\library\DSC2015R’
+The downloaded binary packages are in
+	C:\Users\admin\AppData\Local\Temp\RtmpElKump\downloaded_packages
+```
+
+1. 手動安裝
+    1. 手動移除`C:\Program Files\R\R-3.2.0\library\DSC2015R`
+    1. 手動解壓縮至`C:\Program Files\R\R-3.2.0\library\DSC2015R`
+
 ## swirl 課程安裝失敗
 
 ```
