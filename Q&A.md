@@ -120,3 +120,11 @@ DSC2015R::install_course()
 ![](http://i.imgur.com/O4WLSMH.jpg)
 
 1. 如果是mac，可以先執行`install.packages('dplyr', repos = 'http://taiwanrusergroup.github.io/R', type = 'source')`後再嘗試載入DSC2015R
+
+
+## RStudio (Mac) 無法顯示中文
+
+在 Terminal 裡面輸入`defaults write org.R-project.R force.LANG en_US.UTF-8`，然後重開 RStudio 
+
+出處: [](https://cran.r-project.org/bin/macosx/RMacOSX-FAQ.html#Internationalization-of-the-R_002eapp)
+
