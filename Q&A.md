@@ -126,5 +126,5 @@ DSC2015R::install_course()
 
 在 Terminal 裡面輸入`defaults write org.R-project.R force.LANG en_US.UTF-8`，然後重開 RStudio 
 
-出處: [](https://cran.r-project.org/bin/macosx/RMacOSX-FAQ.html#Internationalization-of-the-R_002eapp)
+出處: [Internationalization of the R.app](https://cran.r-project.org/bin/macosx/RMacOSX-FAQ.html#Internationalization-of-the-R_002eapp)
 
